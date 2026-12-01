@@ -52,7 +52,7 @@ def K(b,w,k,sd,fr,to,tk,cr):
  if k>>fr&1:wk^=x
  elif cr:wk|=1<<to
  return(b^x,w&~tk,wk)if sd==0 else(b&~tk,w^x,wk)
-TT={};KL=[None]*256;HI=[0]*2048;ND=[0];LM=20000;MT=100000
+TT={};KL=[None]*256;HI=[0]*2048;ND=[0];LM=22000;MT=100000
 def S(b,w,k,sd,qu,gp,dp,al,be,pl):
  ND[0]+=1
  if ND[0]>=LM:raise ValueError
