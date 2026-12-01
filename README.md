@@ -16,7 +16,7 @@ env answers status `"done"`.
   same piece, crowning ends the move, no-move loses. Verified move for
   move against the kit env's referee over hundreds of positions.
 - Negamax alpha-beta with iterative deepening to a fixed node budget
-  (20,000 nodes a move, depth 8 at most), quiescence through every
+  (22,000 nodes a move, depth 8 at most), quiescence through every
   forced capture, a transposition table, killer moves and a history
   table. A lone legal move is played at once, with no search.
 - Evaluation: material (man 100, king 175) plus piece-square terms
